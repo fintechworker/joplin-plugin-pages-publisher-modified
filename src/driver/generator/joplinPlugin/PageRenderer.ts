@@ -359,7 +359,7 @@ export class PageRenderer {
     }
 
     const { outputAssetsDir } = this;
-//增加处理windows路径问题
+//2026增加处理windows路径问题
     await fs.copy(this.themeDir, this.outputDir, {
       filter: (src, dest) =>
         dest === this.outputDir ||
